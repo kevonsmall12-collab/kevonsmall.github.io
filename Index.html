@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kevon Small | Portfolio</title>
+    <link rel="stylesheet" href="Styles.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Header / Navigation -->
+    <header>
+      <div class="container">
+        <h1 class="logo">Kevon<span>Small</span></h1>
+
+        <!-- Hamburger Icon -->
+        <div class="menu-toggle" id="menu-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <nav id="navbar">
+          <ul>
+            <li><a href="About.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h2>Hi, I'm <span>Kevon Small</span></h2>
+          <p>
+            A passionate <strong>Web & Digital Media Designer</strong> creating
+            modern, responsive websites and visual identities.
+          </p>
+          <a href="projects.html" class="btn">View My Work</a>
+        </div>
+      </div>
+      <!-- Image Slideshow Section -->
+      <section class="slideshow">
+        <div class="container">
+          <h2>Project Highlights</h2>
+          <div class="slider">
+            <div class="slides">
+              <!-- Each slide -->
+              <div class="slide fade">
+                <img
+                  src="https://via.placeholder.com/1000x600/007bff/ffffff?text=Project+1"
+                  alt="Project 1"
+                />
+              </div>
+
+              <div class="slide fade">
+                <img
+                  src="https://via.placeholder.com/1000x600/00c6ff/ffffff?text=Project+2"
+                  alt="Project 2"
+                />
+              </div>
+
+              <div class="slide fade">
+                <img
+                  src="https://via.placeholder.com/1000x600/ffdd57/000000?text=Project+3"
+                  alt="Project 3"
+                />
+              </div>
+
+              <div class="slide fade">
+                <img
+                  src="https://via.placeholder.com/1000x600/222222/ffffff?text=Project+4"
+                  alt="Project 4"
+                />
+              </div>
+            </div>
+
+            <!-- Navigation Arrows -->
+            <a class="prev" onclick="changeSlide(-1)">&#10094;</a>
+            <a class="next" onclick="changeSlide(1)">&#10095;</a>
+          </div>
+
+          <!-- Dots (navigation indicators) -->
+          <div class="dots">
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+            <span class="dot" onclick="currentSlide(3)"></span>
+            <span class="dot" onclick="currentSlide(4)"></span>
+          </div>
+        </div>
+      </section>
+    </section>
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Featured Projects</h2>
+        <div class="project-grid">
+          <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project 1" />
+            <h3>Creative Agency Website</h3>
+            <p>
+              Responsive website for a digital agency with custom animations and
+              interactive sections.
+            </p>
+          </div>
+          <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project 2" />
+            <h3>Portfolio Redesign</h3>
+            <p>
+              Personal portfolio built from scratch using HTML, CSS, and
+              JavaScript animations.
+            </p>
+          </div>
+          <div class="project-card">
+            <img src="https://via.placeholder.com/400x250" alt="Project 3" />
+            <h3>E-commerce Product Page</h3>
+            <p>
+              Modern e-commerce layout featuring dynamic product filtering and
+              responsive grid design.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <h2>Contact Me</h2>
+        <p>Have a project in mind or want to collaborate? Let's connect!</p>
+        <a href="mailto:Kevonsmall12@gmail.com" class="btn">Send an Email</a>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div class="container">
+        <p>© 2025 Kevon Small. All rights reserved.</p>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/kevonsmall" target="_blank"
+            >LinkedIn</a
+          >
+          | <a href="#" target="_blank">GitHub</a> |
+          <a href="#" target="_blank">Instagram</a>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
